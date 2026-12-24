@@ -1,0 +1,40 @@
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Discord Phoenix Installer</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+    <script type="module" src="/src/main.ts"></script>
+  </head>
+
+  <body>
+    <main class="container">
+      <h1>something</h1>
+      <p>Isomething for Windows</p>
+
+      <section>
+        <label for="install-path">Installation location</label>
+
+        <div class="row">
+          <input
+            id="install-path"
+            type="text"
+            placeholder="Choose installation folder..."
+            readonly
+          />
+          <button id="browse-button">Browse</button>
+        </div>
+      </section>
+
+      <button id="install-button" disabled>
+        Something
+      </button>
+
+      <p id="status">Ready</p>
+
+      <pre id="log">Waiting...</pre>
+    </main>
+  </body>
+</html>
